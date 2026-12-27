@@ -19,7 +19,7 @@ export const caseStudies: CaseStudy[] = [
     solution: "We built a single ecommerce app that brings restaurant ordering and quick commerce together.",
     impact: { value: "10K+", label: "downloads on Google Play" },
     tags: ["Food delivery", "Quick commerce", "Ecommerce"],
-    image: "/screens/screen-2.svg",
+    image: "/screens/bakalaa.png",
   },
   {
     slug: "shipdaak-logistics-aggregator-app",
@@ -29,7 +29,7 @@ export const caseStudies: CaseStudy[] = [
     solution: "We built a logistics aggregator where sellers compare and negotiate prices across couriers such as Blue Dart, ATS and Delhivery.",
     // impact: { value: "", label: "" },
     tags: ["Logistics", "Aggregator", "Price comparison"],
-    image: "/screens/shipdaak.svg",
+    image: "/screens/screen-1.png",
   },
   {
     slug: "ott-entertainment-app",
@@ -39,6 +39,6 @@ export const caseStudies: CaseStudy[] = [
     solution: "We built an OTT app that lets them do that from their phone, whenever they have time alone.",
     // impact: { value: "", label: "" },
     tags: ["OTT", "Entertainment", "Streaming"],
-    image: "/screens/ott.svg",
+    image: "/screens/ott.png",
   },
 ];

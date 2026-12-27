@@ -14,7 +14,6 @@ export const services = [
   { id: "consulting", title: "IT consulting", text: "Clear advice on technology, architecture and scope, so you avoid paying for the wrong build." },
 ] as const;
 
-// Logos are placeholders: replace the files in /public/tech (or change the paths).
 export const technologies = [
   "Flutter", "Kotlin", "PHP", "Java", "Node.js", "Python",
   "React", "HTML", "MySQL", "PostgreSQL", "MongoDB", "Firebase",

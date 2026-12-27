@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { columns, screens } from "@/lib/projects";
 import { motionDisabled } from "@/lib/site";
 import styles from "./Showcase.module.css";
+import { display } from "@/app/fonts";
 
 // How far each column travels (design px) over the whole section.
 // Positive = drifts down, negative = drifts up.
@@ -54,7 +55,9 @@ export default function Showcase() {
   return (
     <section id="work" ref={sectionRef} className={styles.section} aria-labelledby="work-title">
       <header className={styles.intro}>
-        <h2 id="work-title">Apps we&rsquo;ve built</h2>
+        {/* <h2 id="work-title">Apps we&rsquo;ve built</h2> */}
+        <span className={`${styles.big} ${display.className}`}>Our Projects</span>
+
         <p>Mobile products designed, developed and shipped by our team.</p>
       </header>
 

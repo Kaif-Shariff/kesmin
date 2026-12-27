@@ -1,14 +1,15 @@
 export const screens = [
-  { src: "/screens/screen-1.svg", alt: "Bakalaa Admin login screen" },
-  { src: "/screens/screen-2.svg", alt: "Bakalaa food ordering home screen" },
-  { src: "/screens/screen-3.svg", alt: "Bakalaa Restaurant Partner login screen" },
-  { src: "/screens/screen-4.svg", alt: "Project four app screen" },
-  { src: "/screens/screen-5.svg", alt: "Project five app screen" },
-  { src: "/screens/screen-6.svg", alt: "Project six app screen" },
+  { src: "/screens/screen-1.png", alt: "Bakalaa Admin login screen" },
+  { src: "/screens/gojaunt.png", alt: "Project four app screen" },
+  { src: "/screens/gojaunt_home.png", alt: "Project four app screen" },
+  { src: "/screens/bakalaa.png", alt: "Bakalaa food ordering home screen" },
+  { src: "/screens/restaurant.png", alt: "Bakalaa Restaurant Partner login screen" },
+  { src: "/screens/ott.png", alt: "Project six app screen" },
+  { src: "/screens/needx.png", alt: "Project five app screen" },
 ];
 
 export const columns = [
-  [3, 4, 0, 2, 5],
-  [5, 0, 1, 3, 4],
-  [4, 1, 2, 0, 3],
+  [0, 5, 0, 5, 0], // left: Bakalaa Admin, OTT
+  [3, 6, 3, 6, 3], // middle: Bakalaa, NeedX
+  [4, 1, 4, 2, 4], // right: Restaurant Partner, GoJaunt
 ];
