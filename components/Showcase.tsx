@@ -5,11 +5,10 @@ import { columns, screens } from "@/lib/projects";
 import { motionDisabled } from "@/lib/site";
 import styles from "./Showcase.module.css";
 import { display } from "@/app/fonts";
+import { asset } from "@/lib/asset";
 
-// How far each column travels (design px) over the whole section.
-// Positive = drifts down, negative = drifts up.
 const TRAVEL = [-900, 700, -1100];
-const SMOOTHING = 8; // higher = follows the scroll more tightly
+const SMOOTHING = 8;
 
 export default function Showcase() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -28,16 +27,20 @@ export default function Showcase() {
       last = now;
       const rect = section.getBoundingClientRect();
       const vh = window.innerHeight;
-      // 0 when the section enters from below, 1 when it has left at the top.
-      const target = Math.max(0, Math.min(1, (vh - rect.top) / (rect.height + vh)));
-      current = current === null ? target : current + (target - current) * (1 - Math.exp(-SMOOTHING * dt));
+      const target = Math.max(
+        0,
+        Math.min(1, (vh - rect.top) / (rect.height + vh)),
+      );
+      current =
+        current === null
+          ? target
+          : current + (target - current) * (1 - Math.exp(-SMOOTHING * dt));
       columnRefs.current.forEach((col, i) => {
         col?.style.setProperty("--shift", String((current! - 0.5) * TRAVEL[i]));
       });
       frame = requestAnimationFrame(tick);
     };
 
-    // Only animate while the section is on screen.
     const observer = new IntersectionObserver(([entry]) => {
       cancelAnimationFrame(frame);
       if (!entry.isIntersecting) return;
@@ -53,10 +56,17 @@ export default function Showcase() {
   }, []);
 
   return (
-    <section id="work" ref={sectionRef} className={styles.section} aria-labelledby="work-title">
+    <section
+      id="work"
+      ref={sectionRef}
+      className={styles.section}
+      aria-labelledby="work-title"
+    >
       <header className={styles.intro}>
         {/* <h2 id="work-title">Apps we&rsquo;ve built</h2> */}
-        <span className={`${styles.big} ${display.className}`}>Our Projects</span>
+        <span className={`${styles.big} ${display.className}`}>
+          Our Projects
+        </span>
 
         <p>Mobile products designed, developed and shipped by our team.</p>
       </header>
@@ -70,14 +80,13 @@ export default function Showcase() {
                 columnRefs.current[c] = el;
               }}
               className={styles.column}
-              // The same screens repeat across columns, so only one column is read aloud.
               aria-hidden={c !== 1}
             >
               {column.map((index, row) => (
                 <div key={row} className={styles.phone}>
                   <div className={styles.screen}>
                     <img
-                      src={screens[index].src}
+                      src={asset(screens[index].src)}
                       alt={c === 1 ? screens[index].alt : ""}
                     />
                   </div>

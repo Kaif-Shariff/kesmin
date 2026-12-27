@@ -6,6 +6,7 @@ import { caseStudies } from "@/lib/caseStudies";
 import { motionDisabled } from "@/lib/site";
 import { display, script } from "@/app/fonts";
 import styles from "./CaseStudies.module.css";
+import { asset } from "@/lib/asset";
 
 const FIRST_TOP = 24; // where the first card sticks, px from the top
 const PEEK = 18; // how much of each earlier card stays visible
@@ -100,7 +101,7 @@ export default function CaseStudies() {
             <article className={styles.card} onPointerMove={tilt} onPointerLeave={untilt}>
               <div className={styles.visual}>
                 <div className={styles.phone}>
-                  <img src={study.image} alt={`${study.name} app screen`} width={390} height={844} />
+                  <img src={asset(study.image)} alt={`${study.name} app screen`} width={390} height={844} />
                 </div>
               </div>
 

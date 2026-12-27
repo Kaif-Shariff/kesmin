@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { brands, motionDisabled } from "@/lib/site";
 import styles from "./BrandMarquee.module.css";
+import { asset } from "@/lib/asset";
 
 const BASE_SPEED = 60; // px per second
 const MAX_BOOST = 240; // extra speed while scrolling fast
@@ -77,7 +78,7 @@ export default function BrandMarquee() {
           <ul key={copy} className={styles.group} aria-hidden={copy > 0}>
             {brands.map((b) => (
               <li key={b.name}>
-                <img src={b.src} alt={copy === 0 ? b.name : ""} width={b.width} height={56} loading="eager" />
+                <img src={asset(b.src)} alt={copy === 0 ? b.name : ""} width={b.width} height={56} loading="eager" />
               </li>
             ))}
           </ul>
