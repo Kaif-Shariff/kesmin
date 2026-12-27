@@ -1,0 +1,5 @@
+.marquee { position: absolute; left: 0; right: 0; bottom: calc(46 * var(--u)); overflow: hidden; }
+.track { display: flex; width: max-content; will-change: transform; }
+.group { display: flex; list-style: none; gap: 77px; padding: 0 57px 0 20px; }
+.group img { display: block; transition: transform .3s var(--ease), filter .3s; }
+.group img:hover { transform: scale(1.06); filter: brightness(.55); }

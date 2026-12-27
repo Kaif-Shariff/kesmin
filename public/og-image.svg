@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f2f2f2"/>
+  <g fill="#252a30" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="600" y="150" font-size="40">The</text>
+    <text x="600" y="280" font-size="110" font-weight="700">SOFTWARE</text>
+    <text x="600" y="410" font-size="110" font-weight="700" fill="#77797c">DEVELOPER</text>
+    <text x="600" y="510" font-size="40">you need!</text>
+  </g>
+</svg>
